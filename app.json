@@ -1,0 +1,26 @@
+{
+  "id": "cismeaua",
+  "name": "CIȘMEAUA",
+  "tagline": "apă de băut lângă tine",
+  "singular": "Sursă de apă",
+  "icon": "🚰",
+  "color": "#0277bd",
+  "data": "https://chiuta.github.io/vatra-date/cismeaua/",
+  "tag": "vatra-cismeaua",
+  "version": "0.1.0",
+  "fields": {
+    "operator": "Operator",
+    "opening_hours": "Program",
+    "seasonal": "Sezonieră",
+    "natural": "Natural"
+  },
+  "reports": {
+    "ok": "💧 Curge",
+    "dry": "🚱 Nu curge",
+    "dirty": "🤢 Murdară"
+  },
+  "bad": [
+    "dry",
+    "dirty"
+  ]
+}
