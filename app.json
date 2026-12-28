@@ -7,12 +7,13 @@
   "color": "#0277bd",
   "data": "https://chiuta.ro/vatra-date/cismeaua/",
   "tag": "vatra-cismeaua",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "fields": {
     "operator": "Operator",
     "opening_hours": "Program",
     "seasonal": "Sezonieră",
-    "natural": "Natural"
+    "natural": "Natural",
+    "wheelchair": "Acces cu scaun rulant"
   },
   "reports": {
     "ok": "💧 Curge",
@@ -22,5 +23,101 @@
   "bad": [
     "dry",
     "dirty"
-  ]
+  ],
+  "filters": [
+    {
+      "id": "perm",
+      "label": "Tot anul",
+      "tag": "seasonal",
+      "not": "yes"
+    },
+    {
+      "id": "wc",
+      "label": "♿ Accesibilă",
+      "tag": "wheelchair",
+      "value": "yes"
+    }
+  ],
+  "i18n": {
+    "en": {
+      "tagline": "drinking water near you",
+      "singular": "Water source",
+      "fields": {
+        "operator": "Operator",
+        "opening_hours": "Hours",
+        "seasonal": "Seasonal",
+        "natural": "Natural",
+        "wheelchair": "Wheelchair access"
+      },
+      "reports": {
+        "ok": "💧 Flowing",
+        "dry": "🚱 No water",
+        "dirty": "🤢 Dirty"
+      },
+      "filters": {
+        "perm": "All year",
+        "wc": "♿ Accessible"
+      }
+    },
+    "hu": {
+      "tagline": "ivóvíz a közeledben",
+      "singular": "Ivóvízforrás",
+      "fields": {
+        "operator": "Üzemeltető",
+        "opening_hours": "Nyitvatartás",
+        "seasonal": "Idényjellegű",
+        "natural": "Természetes",
+        "wheelchair": "Kerekesszékkel"
+      },
+      "reports": {
+        "ok": "💧 Folyik",
+        "dry": "🚱 Nem folyik",
+        "dirty": "🤢 Koszos"
+      },
+      "filters": {
+        "perm": "Egész évben",
+        "wc": "♿ Akadálymentes"
+      }
+    },
+    "de": {
+      "tagline": "Trinkwasser in deiner Nähe",
+      "singular": "Wasserstelle",
+      "fields": {
+        "operator": "Betreiber",
+        "opening_hours": "Öffnungszeiten",
+        "seasonal": "Saisonal",
+        "natural": "Natürlich",
+        "wheelchair": "Rollstuhlzugang"
+      },
+      "reports": {
+        "ok": "💧 Wasser läuft",
+        "dry": "🚱 Kein Wasser",
+        "dirty": "🤢 Verschmutzt"
+      },
+      "filters": {
+        "perm": "Ganzjährig",
+        "wc": "♿ Barrierefrei"
+      }
+    },
+    "fr": {
+      "tagline": "eau potable près de vous",
+      "singular": "Point d’eau",
+      "fields": {
+        "operator": "Exploitant",
+        "opening_hours": "Horaires",
+        "seasonal": "Saisonnier",
+        "natural": "Naturel",
+        "wheelchair": "Accès fauteuil"
+      },
+      "reports": {
+        "ok": "💧 L’eau coule",
+        "dry": "🚱 À sec",
+        "dirty": "🤢 Sale"
+      },
+      "filters": {
+        "perm": "Toute l’année",
+        "wc": "♿ Accessible"
+      }
+    }
+  }
 }
