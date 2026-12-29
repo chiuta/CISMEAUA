@@ -7,7 +7,7 @@
   "color": "#0277bd",
   "data": "https://chiuta.ro/vatra-date/cismeaua/",
   "tag": "vatra-cismeaua",
-  "version": "0.2.2",
+  "version": "0.3.0",
   "fields": {
     "operator": "Operator",
     "opening_hours": "Program",
@@ -118,6 +118,118 @@
         "perm": "Toute l’année",
         "wc": "♿ Accessible"
       }
+    }
+  },
+  "landing": {
+    "ro": {
+      "headline": "Unde bei apă?",
+      "lead": "Cișmele și surse de apă de băut din România, pe o singură hartă, cu ce au raportat oamenii: curge, nu curge, murdară.",
+      "cards": [
+        [
+          "💧",
+          "Curge sau nu",
+          "Vezi ultimul raport înainte să faci drumul."
+        ],
+        [
+          "♿",
+          "Filtre utile",
+          "Surse disponibile tot anul și accesibile cu scaunul rulant, unde datele o spun."
+        ]
+      ],
+      "faq": [
+        [
+          "Apa e sigură de băut?",
+          "Aplicația nu poate garanta asta. Arată ce e marcat în OpenStreetMap ca apă de băut. Dacă apa arată sau miroase ciudat, nu o bea și raportează."
+        ]
+      ]
+    },
+    "en": {
+      "headline": "Where can you drink water?",
+      "lead": "Drinking-water points in Romania on one map, with what people reported: flowing, dry, dirty.",
+      "cards": [
+        [
+          "💧",
+          "Flowing or not",
+          "Check the latest report before you walk there."
+        ],
+        [
+          "♿",
+          "Useful filters",
+          "All-year and wheelchair-accessible points, where the data says so."
+        ]
+      ],
+      "faq": [
+        [
+          "Is the water safe?",
+          "The app cannot guarantee it. It shows what OpenStreetMap marks as drinking water. If it looks or smells wrong, do not drink it and report it."
+        ]
+      ]
+    },
+    "hu": {
+      "headline": "Hol ihatsz vizet?",
+      "lead": "Románia ivóvízforrásai egy térképen, az emberek jelentéseivel: folyik, nem folyik, koszos.",
+      "cards": [
+        [
+          "💧",
+          "Folyik vagy nem",
+          "Nézd meg a friss jelentést, mielőtt elindulsz."
+        ],
+        [
+          "♿",
+          "Hasznos szűrők",
+          "Egész évben elérhető és akadálymentes források, ahol az adat ezt jelzi."
+        ]
+      ],
+      "faq": [
+        [
+          "Biztonságos a víz?",
+          "Az alkalmazás ezt nem garantálhatja. Azt mutatja, amit az OpenStreetMap ivóvízként jelöl. Ha furcsa a színe vagy a szaga, ne idd meg, és jelentsd."
+        ]
+      ]
+    },
+    "de": {
+      "headline": "Wo gibt es Trinkwasser?",
+      "lead": "Trinkwasserstellen in Rumänien auf einer Karte, mit Meldungen: läuft, kein Wasser, verschmutzt.",
+      "cards": [
+        [
+          "💧",
+          "Läuft oder nicht",
+          "Vor dem Weg die letzte Meldung ansehen."
+        ],
+        [
+          "♿",
+          "Nützliche Filter",
+          "Ganzjährige und barrierefreie Stellen, soweit die Daten es angeben."
+        ]
+      ],
+      "faq": [
+        [
+          "Ist das Wasser sicher?",
+          "Das kann die App nicht garantieren. Sie zeigt, was in OpenStreetMap als Trinkwasser markiert ist. Wirkt es auffällig, nicht trinken und melden."
+        ]
+      ]
+    },
+    "fr": {
+      "headline": "Où boire de l’eau ?",
+      "lead": "Les points d’eau potable de Roumanie sur une carte, avec les signalements : coule, à sec, sale.",
+      "cards": [
+        [
+          "💧",
+          "Ça coule ou pas",
+          "Consultez le dernier signalement avant d’y aller."
+        ],
+        [
+          "♿",
+          "Filtres utiles",
+          "Points ouverts toute l’année et accessibles en fauteuil, quand les données le disent."
+        ]
+      ],
+      "faq": [
+        [
+          "L’eau est-elle sûre ?",
+          "L’application ne peut pas le garantir. Elle montre ce qu’OpenStreetMap indique comme potable. Si elle paraît suspecte, ne la buvez pas et signalez-le."
+        ]
+      ]
     }
   }
 }
