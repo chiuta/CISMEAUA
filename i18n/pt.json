@@ -1,0 +1,42 @@
+{
+ "tagline": "água potável perto de ti",
+ "singular": "Fonte de água",
+ "fields": {
+  "operator": "Operador",
+  "opening_hours": "Horário",
+  "seasonal": "Sazonal",
+  "natural": "Natural",
+  "wheelchair": "Acesso em cadeira de rodas"
+ },
+ "reports": {
+  "ok": "💧 A correr",
+  "dry": "🚱 Sem água",
+  "dirty": "🤢 Suja"
+ },
+ "landing": {
+  "headline": "Onde podes beber água?",
+  "lead": "Pontos de água potável na Roménia num só mapa, com o que as pessoas reportaram: a correr, seca, suja.",
+  "cards": [
+   [
+    "💧",
+    "A correr ou não",
+    "Vê o último reporte antes de ires até lá."
+   ],
+   [
+    "♿",
+    "Filtros úteis",
+    "Pontos disponíveis todo o ano e acessíveis em cadeira de rodas, quando os dados o indicam."
+   ]
+  ],
+  "faq": [
+   [
+    "A água é segura?",
+    "A aplicação não o pode garantir. Mostra o que o OpenStreetMap marca como água potável. Se o aspeto ou o cheiro forem estranhos, não bebas e reporta."
+   ]
+  ]
+ },
+ "filters": {
+  "perm": "Todo o ano",
+  "wc": "♿ Acessível"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "tagline": "ujë i pijshëm pranë teje",
+ "singular": "Burim uji",
+ "fields": {
+  "operator": "Operatori",
+  "opening_hours": "Orari",
+  "seasonal": "Sezonal",
+  "natural": "Natyror",
+  "wheelchair": "Qasje me karrocë"
+ },
+ "reports": {
+  "ok": "💧 Rrjedh",
+  "dry": "🚱 S'ka ujë",
+  "dirty": "🤢 I ndotur"
+ },
+ "landing": {
+  "headline": "Ku mund të pish ujë?",
+  "lead": "Pikat e ujit të pijshëm në Rumani në një hartë të vetme, me çfarë kanë raportuar njerëzit: rrjedh, i tharë, i ndotur.",
+  "cards": [
+   [
+    "💧",
+    "Rrjedh apo jo",
+    "Shiko raportin e fundit para se të shkosh atje."
+   ],
+   [
+    "♿",
+    "Filtra të dobishëm",
+    "Pika gjatë gjithë vitit dhe të qasshme me karrocë, aty ku të dhënat e tregojnë."
+   ]
+  ],
+  "faq": [
+   [
+    "A është uji i sigurt?",
+    "Aplikacioni nuk mund ta garantojë. Ai tregon atë që OpenStreetMap e shënon si ujë të pijshëm. Nëse duket ose mban erë të çuditshme, mos e pi dhe raportoje."
+   ]
+  ]
+ },
+ "filters": {
+  "perm": "Gjithë vitin",
+  "wc": "♿ Me qasje"
+ }
+}

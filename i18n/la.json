@@ -1,0 +1,42 @@
+{
+ "tagline": "aqua potabilis prope te",
+ "singular": "Fons aquae",
+ "fields": {
+  "operator": "Curator",
+  "opening_hours": "Horae",
+  "seasonal": "Pro tempestate",
+  "natural": "Naturalis",
+  "wheelchair": "Aditus sellae rotatili"
+ },
+ "reports": {
+  "ok": "💧 Fluit",
+  "dry": "🚱 Sine aqua",
+  "dirty": "🤢 Sordida"
+ },
+ "landing": {
+  "headline": "Ubi aquam bibere potes?",
+  "lead": "Fontes aquae potabilis in Romania in una tabula, cum iis quae homines nuntiaverunt: fluit, siccus, sordidus.",
+  "cards": [
+   [
+    "💧",
+    "Fluitne",
+    "Inspice novissimum nuntium antequam illuc eas."
+   ],
+   [
+    "♿",
+    "Cribra utilia",
+    "Fontes toto anno praesto et sellae rotatili pervii, ubi data id dicunt."
+   ]
+  ],
+  "faq": [
+   [
+    "Estne aqua tuta?",
+    "Applicatio id praestare non potest. Ostendit quod OpenStreetMap ut aquam potabilem notat. Si aspectu aut odore mala videtur, noli bibere et nuntia."
+   ]
+  ]
+ },
+ "filters": {
+  "perm": "Toto anno",
+  "wc": "♿ Pervium"
+ }
+}

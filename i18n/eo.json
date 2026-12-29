@@ -1,0 +1,42 @@
+{
+ "tagline": "trinkakvo proksime de vi",
+ "singular": "Akvofonto",
+ "fields": {
+  "operator": "Funkciiganto",
+  "opening_hours": "Horaro",
+  "seasonal": "Laŭsezona",
+  "natural": "Natura",
+  "wheelchair": "Rulseĝa aliro"
+ },
+ "reports": {
+  "ok": "💧 Fluas",
+  "dry": "🚱 Sen akvo",
+  "dirty": "🤢 Malpura"
+ },
+ "landing": {
+  "headline": "Kie vi povas trinki akvon?",
+  "lead": "Trinkakvaj lokoj en Rumanio sur unu mapo, kun tio, kion homoj raportis: fluas, seka, malpura.",
+  "cards": [
+   [
+    "💧",
+    "Ĉu fluas?",
+    "Kontrolu la lastan raporton antaŭ ol iri tien."
+   ],
+   [
+    "♿",
+    "Utilaj filtriloj",
+    "Lokoj disponeblaj la tutan jaron kaj alireblaj per rulseĝo, kie la datumoj tion indikas."
+   ]
+  ],
+  "faq": [
+   [
+    "Ĉu la akvo estas sekura?",
+    "La aplikaĵo ne povas garantii tion. Ĝi montras, kion OpenStreetMap markas kiel trinkakvon. Se ĝi aspektas aŭ odoras strange, ne trinku kaj raportu ĝin."
+   ]
+  ]
+ },
+ "filters": {
+  "perm": "Tutjare",
+  "wc": "♿ Alirebla"
+ }
+}

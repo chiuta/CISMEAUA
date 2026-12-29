@@ -1,0 +1,42 @@
+{
+ "tagline": "acqua potabile vicino a te",
+ "singular": "Punto acqua",
+ "fields": {
+  "operator": "Gestore",
+  "opening_hours": "Orari",
+  "seasonal": "Stagionale",
+  "natural": "Naturale",
+  "wheelchair": "Accesso in carrozzina"
+ },
+ "reports": {
+  "ok": "💧 Scorre",
+  "dry": "🚱 Senza acqua",
+  "dirty": "🤢 Sporca"
+ },
+ "landing": {
+  "headline": "Dove puoi bere acqua?",
+  "lead": "I punti di acqua potabile in Romania su un’unica mappa, con le segnalazioni delle persone: scorre, secca, sporca.",
+  "cards": [
+   [
+    "💧",
+    "Scorre o no",
+    "Controlla l’ultima segnalazione prima di andarci."
+   ],
+   [
+    "♿",
+    "Filtri utili",
+    "Punti attivi tutto l’anno e accessibili in carrozzina, dove i dati lo indicano."
+   ]
+  ],
+  "faq": [
+   [
+    "L’acqua è sicura?",
+    "L’app non può garantirlo. Mostra ciò che OpenStreetMap indica come acqua potabile. Se ha un aspetto o un odore strano, non berla e segnalalo."
+   ]
+  ]
+ },
+ "filters": {
+  "perm": "Tutto l’anno",
+  "wc": "♿ Accessibile"
+ }
+}

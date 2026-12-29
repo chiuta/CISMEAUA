@@ -1,0 +1,42 @@
+{
+ "tagline": "yakınındaki içme suyu",
+ "singular": "Su kaynağı",
+ "fields": {
+  "operator": "İşletmeci",
+  "opening_hours": "Saatler",
+  "seasonal": "Mevsimlik",
+  "natural": "Doğal",
+  "wheelchair": "Tekerlekli sandalye erişimi"
+ },
+ "reports": {
+  "ok": "💧 Akıyor",
+  "dry": "🚱 Su yok",
+  "dirty": "🤢 Kirli"
+ },
+ "landing": {
+  "headline": "Nerede su içebilirsin?",
+  "lead": "Romanya'daki içme suyu noktaları tek haritada, insanların bildirdikleriyle: akıyor, kuru, kirli.",
+  "cards": [
+   [
+    "💧",
+    "Akıyor mu, akmıyor mu",
+    "Yola çıkmadan önce son bildirime bak."
+   ],
+   [
+    "♿",
+    "Yararlı filtreler",
+    "Verilerde belirtilmişse, yıl boyu açık ve tekerlekli sandalyeye uygun noktalar."
+   ]
+  ],
+  "faq": [
+   [
+    "Su güvenli mi?",
+    "Uygulama bunu garanti edemez. OpenStreetMap'te içme suyu olarak işaretlenenleri gösterir. Görünüşü ya da kokusu tuhafsa içme ve bildir."
+   ]
+  ]
+ },
+ "filters": {
+  "perm": "Yıl boyu",
+  "wc": "♿ Erişilebilir"
+ }
+}

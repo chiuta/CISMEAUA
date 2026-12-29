@@ -1,0 +1,42 @@
+{
+ "tagline": "pitná voda ve vašem okolí",
+ "singular": "Zdroj vody",
+ "fields": {
+  "operator": "Provozovatel",
+  "opening_hours": "Otevírací doba",
+  "seasonal": "Sezónní",
+  "natural": "Přírodní",
+  "wheelchair": "Přístup na vozíku"
+ },
+ "reports": {
+  "ok": "💧 Teče",
+  "dry": "🚱 Neteče",
+  "dirty": "🤢 Špinavá"
+ },
+ "landing": {
+  "headline": "Kde se můžete napít?",
+  "lead": "Místa s pitnou vodou v Rumunsku na jedné mapě, s hlášeními lidí: teče, neteče, špinavá.",
+  "cards": [
+   [
+    "💧",
+    "Teče, nebo ne",
+    "Než tam vyrazíte, podívejte se na poslední hlášení."
+   ],
+   [
+    "♿",
+    "Užitečné filtry",
+    "Celoroční a bezbariérová místa, pokud to data uvádějí."
+   ]
+  ],
+  "faq": [
+   [
+    "Je voda nezávadná?",
+    "Aplikace to nemůže zaručit. Zobrazuje to, co je v OpenStreetMap označeno jako pitná voda. Pokud vypadá nebo páchne divně, nepijte ji a nahlaste to."
+   ]
+  ]
+ },
+ "filters": {
+  "perm": "Celoročně",
+  "wc": "♿ Bezbariérové"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "tagline": "woda pitna blisko ciebie",
+ "singular": "Źródło wody",
+ "fields": {
+  "operator": "Operator",
+  "opening_hours": "Godziny",
+  "seasonal": "Sezonowe",
+  "natural": "Naturalne",
+  "wheelchair": "Dostęp dla wózków"
+ },
+ "reports": {
+  "ok": "💧 Płynie",
+  "dry": "🚱 Brak wody",
+  "dirty": "🤢 Brudna"
+ },
+ "landing": {
+  "headline": "Gdzie można napić się wody?",
+  "lead": "Punkty z wodą pitną w Rumunii na jednej mapie, ze zgłoszeniami ludzi: płynie, nie płynie, brudna.",
+  "cards": [
+   [
+    "💧",
+    "Płynie czy nie",
+    "Sprawdź ostatnie zgłoszenie, zanim tam pójdziesz."
+   ],
+   [
+    "♿",
+    "Przydatne filtry",
+    "Punkty całoroczne i dostępne dla wózków, jeśli dane to wskazują."
+   ]
+  ],
+  "faq": [
+   [
+    "Czy woda jest bezpieczna?",
+    "Aplikacja nie może tego zagwarantować. Pokazuje to, co w OpenStreetMap oznaczono jako wodę pitną. Jeśli woda wygląda lub pachnie podejrzanie, nie pij jej i zgłoś to."
+   ]
+  ]
+ },
+ "filters": {
+  "perm": "Cały rok",
+  "wc": "♿ Dostępne"
+ }
+}

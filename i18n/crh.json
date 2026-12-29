@@ -1,0 +1,42 @@
+{
+ "tagline": "yanıñda içme suvı",
+ "singular": "Suv menbası",
+ "fields": {
+  "operator": "İşletici",
+  "opening_hours": "İş saatları",
+  "seasonal": "Mevsimlik",
+  "natural": "Tabiiy",
+  "wheelchair": "Tegerekli kürsünen irişim"
+ },
+ "reports": {
+  "ok": "💧 Aqa",
+  "dry": "🚱 Suv yoq",
+  "dirty": "🤢 Kirli"
+ },
+ "landing": {
+  "headline": "Qayda suv içip olasıñ?",
+  "lead": "Romaniyada içme suvı noqtaları bir haritada, insanlar bildirgeninen: aqa, qurı, kirli.",
+  "cards": [
+   [
+    "💧",
+    "Aqamı, yoqmı",
+    "Anda barmazdan evel soñki haberge baq."
+   ],
+   [
+    "♿",
+    "Faydalı süzgüçler",
+    "Yıl boyu çalışqan ve tegerekli kürsünen irişilgen noqtalar, malümat olğan yerde."
+   ]
+  ],
+  "faq": [
+   [
+    "Suv havfsızmı?",
+    "Programma buña kefil olamaz. O, OpenStreetMap'te içme suvı olaraq belgilengenini köstere. Körünişi yaki qoqusı şübheli olsa, içme ve bildir."
+   ]
+  ]
+ },
+ "filters": {
+  "perm": "Yıl boyu",
+  "wc": "♿ İrişimli"
+ }
+}

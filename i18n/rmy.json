@@ -1,0 +1,42 @@
+{
+ "tagline": "pani piimasqo paśal tute",
+ "singular": "Paniqo źrolo",
+ "fields": {
+  "operator": "Operatori",
+  "opening_hours": "Programo",
+  "seasonal": "Sezonesqo",
+  "natural": "Naturalno",
+  "wheelchair": "Aresipen rotenqe skaminesa"
+ },
+ "reports": {
+  "ok": "💧 Thavdel",
+  "dry": "🚱 Naj pani",
+  "dirty": "🤢 Melalo"
+ },
+ "landing": {
+  "headline": "Kaj śaj pes pani?",
+  "lead": "Piimasqe paniqe thana ande Rumùnia pe jekh harta, odolesa so phendine e manuśa: thavdel, śuko, melalo.",
+  "cards": [
+   [
+    "💧",
+    "Thavdel vaj na",
+    "Dikh o paluno raporto anglal te ʒas othe."
+   ],
+   [
+    "♿",
+    "Laććhe filtrur",
+    "Thana saoro berś thaj rotenqe skaminesqe, kaj e datură phenen."
+   ]
+  ],
+  "faq": [
+   [
+    "O pani si laććho te pel pes?",
+    "I aplikàcia naśti del garància. Sikavel so si markome ande OpenStreetMap sar piimasqo pani. Te dićhol vaj khandel nasul, na pi les thaj phen."
+   ]
+  ]
+ },
+ "filters": {
+  "perm": "Saoro berś",
+  "wc": "♿ Aresimasqo"
+ }
+}
