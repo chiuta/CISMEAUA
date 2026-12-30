@@ -1,0 +1,42 @@
+{
+ "tagline": "juomavettä lähelläsi",
+ "singular": "Vesilähde",
+ "fields": {
+  "operator": "Ylläpitäjä",
+  "opening_hours": "Aukioloajat",
+  "seasonal": "Kausittainen",
+  "natural": "Luonnollinen",
+  "wheelchair": "Esteetön pyörätuolilla"
+ },
+ "reports": {
+  "ok": "💧 Vesi virtaa",
+  "dry": "🚱 Ei vettä",
+  "dirty": "🤢 Likaista"
+ },
+ "landing": {
+  "headline": "Missä voi juoda vettä?",
+  "lead": "Romanian juomavesipisteet yhdellä kartalla ihmisten ilmoituksineen: virtaa, kuiva, likainen.",
+  "cards": [
+   [
+    "💧",
+    "Virtaako vai ei",
+    "Katso viimeisin ilmoitus ennen lähtöä."
+   ],
+   [
+    "♿",
+    "Hyödyllisiä suodattimia",
+    "Ympärivuotiset ja esteettömät pisteet, jos tiedot kertovat sen."
+   ]
+  ],
+  "faq": [
+   [
+    "Onko vesi turvallista?",
+    "Sovellus ei voi taata sitä. Se näyttää, mitä OpenStreetMap merkitsee juomavedeksi. Jos vesi näyttää tai haisee oudolta, älä juo ja ilmoita."
+   ]
+  ]
+ },
+ "filters": {
+  "perm": "Ympäri vuoden",
+  "wc": "♿ Esteetön"
+ }
+}

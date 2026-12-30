@@ -1,0 +1,42 @@
+{
+ "tagline": "joogivesi sinu lähedal",
+ "singular": "Veeallikas",
+ "fields": {
+  "operator": "Haldaja",
+  "opening_hours": "Lahtiolekuajad",
+  "seasonal": "Hooajaline",
+  "natural": "Looduslik",
+  "wheelchair": "Ratastooliga ligipääs"
+ },
+ "reports": {
+  "ok": "💧 Vesi voolab",
+  "dry": "🚱 Vett pole",
+  "dirty": "🤢 Must"
+ },
+ "landing": {
+  "headline": "Kus saab vett juua?",
+  "lead": "Rumeenia joogiveekohad ühel kaardil koos inimeste teadetega: voolab, kuiv, must.",
+  "cards": [
+   [
+    "💧",
+    "Voolab või mitte",
+    "Vaata enne minekut viimast teadet."
+   ],
+   [
+    "♿",
+    "Kasulikud filtrid",
+    "Aastaringsed ja ratastooliga ligipääsetavad kohad, kui andmed seda näitavad."
+   ]
+  ],
+  "faq": [
+   [
+    "Kas vesi on ohutu?",
+    "Rakendus ei saa seda tagada. See näitab, mida OpenStreetMap märgib joogiveeks. Kui vesi näeb välja või lõhnab imelikult, ära joo ja teata sellest."
+   ]
+  ]
+ },
+ "filters": {
+  "perm": "Aasta ringi",
+  "wc": "♿ Ligipääsetav"
+ }
+}

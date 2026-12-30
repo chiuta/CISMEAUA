@@ -1,0 +1,42 @@
+{
+ "tagline": "pitna voda v bližini",
+ "singular": "Vodni vir",
+ "fields": {
+  "operator": "Upravljavec",
+  "opening_hours": "Delovni čas",
+  "seasonal": "Sezonsko",
+  "natural": "Naravno",
+  "wheelchair": "Dostop z vozičkom"
+ },
+ "reports": {
+  "ok": "💧 Voda teče",
+  "dry": "🚱 Ni vode",
+  "dirty": "🤢 Umazano"
+ },
+ "landing": {
+  "headline": "Kje se lahko napijete vode?",
+  "lead": "Točke pitne vode v Romuniji na enem zemljevidu s sporočili ljudi: teče, suho, umazano.",
+  "cards": [
+   [
+    "💧",
+    "Teče ali ne",
+    "Pred odhodom preverite zadnje sporočilo."
+   ],
+   [
+    "♿",
+    "Uporabni filtri",
+    "Točke, dostopne vse leto in z vozičkom, kjer podatki to navajajo."
+   ]
+  ],
+  "faq": [
+   [
+    "Je voda varna?",
+    "Aplikacija tega ne more jamčiti. Kaže, kar OpenStreetMap označuje kot pitno vodo. Če je videz ali vonj sumljiv, je ne pijte in to sporočite."
+   ]
+  ]
+ },
+ "filters": {
+  "perm": "Vse leto",
+  "wc": "♿ Dostopno"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "tagline": "geriamasis vanduo netoliese",
+ "singular": "Vandens šaltinis",
+ "fields": {
+  "operator": "Operatorius",
+  "opening_hours": "Darbo laikas",
+  "seasonal": "Sezoninis",
+  "natural": "Natūralus",
+  "wheelchair": "Pritaikyta neįgaliųjų vežimėliui"
+ },
+ "reports": {
+  "ok": "💧 Vanduo teka",
+  "dry": "🚱 Vandens nėra",
+  "dirty": "🤢 Nešvarus"
+ },
+ "landing": {
+  "headline": "Kur atsigerti vandens?",
+  "lead": "Geriamojo vandens vietos Rumunijoje viename žemėlapyje su žmonių pranešimais: teka, sausa, nešvaru.",
+  "cards": [
+   [
+    "💧",
+    "Teka ar ne",
+    "Prieš eidami peržiūrėkite naujausią pranešimą."
+   ],
+   [
+    "♿",
+    "Naudingi filtrai",
+    "Visus metus ir vežimėliui prieinami taškai, kur duomenys tai nurodo."
+   ]
+  ],
+  "faq": [
+   [
+    "Ar vanduo saugus?",
+    "Programėlė to negarantuoja. Ji rodo, ką OpenStreetMap žymi kaip geriamąjį vandenį. Jei atrodo ar kvepia įtartinai, negerkite ir praneškite."
+   ]
+  ]
+ },
+ "filters": {
+  "perm": "Visus metus",
+  "wc": "♿ Pritaikyta"
+ }
+}

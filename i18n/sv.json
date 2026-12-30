@@ -1,0 +1,42 @@
+{
+ "tagline": "dricksvatten nära dig",
+ "singular": "Vattenkälla",
+ "fields": {
+  "operator": "Operatör",
+  "opening_hours": "Öppettider",
+  "seasonal": "Säsongsvis",
+  "natural": "Naturlig",
+  "wheelchair": "Rullstolsanpassat"
+ },
+ "reports": {
+  "ok": "💧 Vattnet rinner",
+  "dry": "🚱 Inget vatten",
+  "dirty": "🤢 Smutsigt"
+ },
+ "landing": {
+  "headline": "Var kan man dricka vatten?",
+  "lead": "Dricksvattenställen i Rumänien på en karta med folks rapporter: rinner, torrt, smutsigt.",
+  "cards": [
+   [
+    "💧",
+    "Rinner det eller inte",
+    "Kolla senaste rapporten innan du går dit."
+   ],
+   [
+    "♿",
+    "Användbara filter",
+    "Platser öppna året runt och för rullstol, där data visar det."
+   ]
+  ],
+  "faq": [
+   [
+    "Är vattnet säkert?",
+    "Appen kan inte garantera det. Den visar vad OpenStreetMap märkt som dricksvatten. Ser eller luktar det fel, drick inte och rapportera."
+   ]
+  ]
+ },
+ "filters": {
+  "perm": "Året runt",
+  "wc": "♿ Tillgänglig"
+ }
+}

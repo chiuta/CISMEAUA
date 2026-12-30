@@ -1,0 +1,42 @@
+{
+ "tagline": "dzeramais ūdens tavā tuvumā",
+ "singular": "Ūdens avots",
+ "fields": {
+  "operator": "Apsaimniekotājs",
+  "opening_hours": "Darba laiks",
+  "seasonal": "Sezonāls",
+  "natural": "Dabisks",
+  "wheelchair": "Pieejams ratiņkrēslā"
+ },
+ "reports": {
+  "ok": "💧 Ūdens tek",
+  "dry": "🚱 Nav ūdens",
+  "dirty": "🤢 Netīrs"
+ },
+ "landing": {
+  "headline": "Kur var padzerties?",
+  "lead": "Dzeramā ūdens vietas Rumānijā vienā kartē ar cilvēku ziņojumiem: tek, sauss, netīrs.",
+  "cards": [
+   [
+    "💧",
+    "Tek vai netek",
+    "Pirms iešanas apskati jaunāko ziņojumu."
+   ],
+   [
+    "♿",
+    "Noderīgi filtri",
+    "Visu gadu un ratiņkrēslā pieejami punkti, ja dati to norāda."
+   ]
+  ],
+  "faq": [
+   [
+    "Vai ūdens ir drošs?",
+    "Lietotne to nevar garantēt. Tā rāda, ko OpenStreetMap atzīmē kā dzeramo ūdeni. Ja izskats vai smarža ir aizdomīga, nedzer un ziņo."
+   ]
+  ]
+ },
+ "filters": {
+  "perm": "Visu gadu",
+  "wc": "♿ Pieejams"
+ }
+}

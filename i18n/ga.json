@@ -1,0 +1,42 @@
+{
+ "tagline": "uisce óil in aice leat",
+ "singular": "Foinse uisce",
+ "fields": {
+  "operator": "Oibreoir",
+  "opening_hours": "Uaireanta",
+  "seasonal": "Séasúrach",
+  "natural": "Nádúrtha",
+  "wheelchair": "Rochtain do chathaoir rothaí"
+ },
+ "reports": {
+  "ok": "💧 Ag sileadh",
+  "dry": "🚱 Gan uisce",
+  "dirty": "🤢 Salach"
+ },
+ "landing": {
+  "headline": "Cá bhféadfaidh tú uisce a ól?",
+  "lead": "Pointí uisce óil sa Rómáin ar léarscáil amháin, leis an méid a thuairiscigh daoine: ag sileadh, tirim, salach.",
+  "cards": [
+   [
+    "💧",
+    "Ag sileadh nó nach bhfuil",
+    "Seiceáil an tuairisc is déanaí sula siúlann tú ann."
+   ],
+   [
+    "♿",
+    "Scagairí úsáideacha",
+    "Pointí atá ar fáil ar feadh na bliana agus do chathaoireacha rothaí, áit a ndeir na sonraí é."
+   ]
+  ],
+  "faq": [
+   [
+    "An bhfuil an t-uisce sábháilte?",
+    "Ní féidir leis an aip é a ráthú. Taispeánann sí a marcálann OpenStreetMap mar uisce óil. Má tá cuma nó boladh ait air, ná hól é agus tuairiscigh é."
+   ]
+  ]
+ },
+ "filters": {
+  "perm": "Ar feadh na bliana",
+  "wc": "♿ Inrochtana"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "tagline": "drinkwater in de buurt",
+ "singular": "Waterbron",
+ "fields": {
+  "operator": "Exploitant",
+  "opening_hours": "Openingstijden",
+  "seasonal": "Seizoensgebonden",
+  "natural": "Natuurlijk",
+  "wheelchair": "Rolstoeltoegang"
+ },
+ "reports": {
+  "ok": "💧 Er stroomt water",
+  "dry": "🚱 Geen water",
+  "dirty": "🤢 Vuil"
+ },
+ "landing": {
+  "headline": "Waar kun je water drinken?",
+  "lead": "Drinkwaterpunten in Roemenië op één kaart, met wat mensen melden: stroomt, droog, vuil.",
+  "cards": [
+   [
+    "💧",
+    "Stroomt het of niet",
+    "Bekijk de laatste melding voor je erheen loopt."
+   ],
+   [
+    "♿",
+    "Handige filters",
+    "Punten die het hele jaar en met een rolstoel bereikbaar zijn, waar de gegevens dat aangeven."
+   ]
+  ],
+  "faq": [
+   [
+    "Is het water veilig?",
+    "Dat kan de app niet garanderen. Ze toont wat OpenStreetMap als drinkwater markeert. Ziet of ruikt het vreemd, drink het dan niet en meld het."
+   ]
+  ]
+ },
+ "filters": {
+  "perm": "Het hele jaar",
+  "wc": "♿ Toegankelijk"
+ }
+}

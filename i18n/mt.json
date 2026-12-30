@@ -1,0 +1,42 @@
+{
+ "tagline": "ilma tax-xorb qribek",
+ "singular": "Sors tal-ilma",
+ "fields": {
+  "operator": "Operatur",
+  "opening_hours": "Ħinijiet",
+  "seasonal": "Staġonali",
+  "natural": "Naturali",
+  "wheelchair": "Aċċess bis-siġġu tar-roti"
+ },
+ "reports": {
+  "ok": "💧 Qed iċarċar",
+  "dry": "🚱 Bla ilma",
+  "dirty": "🤢 Maħmuġ"
+ },
+ "landing": {
+  "headline": "Fejn tista’ tixrob l-ilma?",
+  "lead": "Punti tal-ilma tax-xorb fir-Rumanija fuq mappa waħda, b’dak li rrappurtaw in-nies: iċarċar, niexef, maħmuġ.",
+  "cards": [
+   [
+    "💧",
+    "Iċarċar jew le",
+    "Iċċekkja l-aħħar rapport qabel timxi sa hemm."
+   ],
+   [
+    "♿",
+    "Filtri utli",
+    "Punti disponibbli s-sena kollha u aċċessibbli bis-siġġu tar-roti, fejn id-data tgħid hekk."
+   ]
+  ],
+  "faq": [
+   [
+    "L-ilma sikur?",
+    "L-app ma tistax tiggarantih. Turi dak li OpenStreetMap jimmarka bħala ilma tax-xorb. Jekk jidher jew jinxtamm ħażin, tixorbux u rrappurtah."
+   ]
+  ]
+ },
+ "filters": {
+  "perm": "Is-sena kollha",
+  "wc": "♿ Aċċessibbli"
+ }
+}

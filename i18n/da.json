@@ -1,0 +1,42 @@
+{
+ "tagline": "drikkevand i nærheden",
+ "singular": "Vandkilde",
+ "fields": {
+  "operator": "Operatør",
+  "opening_hours": "Åbningstider",
+  "seasonal": "Sæsonbestemt",
+  "natural": "Naturlig",
+  "wheelchair": "Kørestolsadgang"
+ },
+ "reports": {
+  "ok": "💧 Der løber vand",
+  "dry": "🚱 Intet vand",
+  "dirty": "🤢 Snavset"
+ },
+ "landing": {
+  "headline": "Hvor kan man drikke vand?",
+  "lead": "Drikkevandssteder i Rumænien på ét kort med folks indberetninger: løber, tør, snavset.",
+  "cards": [
+   [
+    "💧",
+    "Løber der vand?",
+    "Tjek den seneste indberetning, før du går derhen."
+   ],
+   [
+    "♿",
+    "Nyttige filtre",
+    "Helårs- og kørestolstilgængelige steder, hvor dataene viser det."
+   ]
+  ],
+  "faq": [
+   [
+    "Er vandet sikkert?",
+    "Det kan appen ikke garantere. Den viser, hvad OpenStreetMap markerer som drikkevand. Ser eller lugter det forkert, så drik det ikke, og indberet det."
+   ]
+  ]
+ },
+ "filters": {
+  "perm": "Hele året",
+  "wc": "♿ Tilgængelig"
+ }
+}
