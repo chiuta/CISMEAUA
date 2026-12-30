@@ -1,0 +1,42 @@
+{
+ "tagline": "air minuman berdekatan anda",
+ "singular": "Punca air",
+ "fields": {
+  "operator": "Pengendali",
+  "opening_hours": "Waktu operasi",
+  "seasonal": "Bermusim",
+  "natural": "Semula jadi",
+  "wheelchair": "Akses kerusi roda"
+ },
+ "reports": {
+  "ok": "💧 Mengalir",
+  "dry": "🚱 Tiada air",
+  "dirty": "🤢 Kotor"
+ },
+ "landing": {
+  "headline": "Di mana saya boleh minum air?",
+  "lead": "Titik air minuman di Romania pada satu peta, dengan laporan orang ramai: mengalir, kering, kotor.",
+  "cards": [
+   [
+    "💧",
+    "Mengalir atau tidak",
+    "Lihat laporan terkini sebelum berjalan ke sana."
+   ],
+   [
+    "♿",
+    "Penapis berguna",
+    "Titik sepanjang tahun dan untuk kerusi roda, jika data menyatakannya."
+   ]
+  ],
+  "faq": [
+   [
+    "Adakah air itu selamat?",
+    "Aplikasi tidak boleh menjamin. Ia memaparkan apa yang OpenStreetMap tandakan sebagai air minuman. Jika rupa atau baunya pelik, jangan minum dan laporkan."
+   ]
+  ]
+ },
+ "filters": {
+  "perm": "Sepanjang tahun",
+  "wc": "♿ Mudah diakses"
+ }
+}
