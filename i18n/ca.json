@@ -1,0 +1,42 @@
+{
+ "tagline": "aigua potable a prop",
+ "singular": "Font d'aigua",
+ "fields": {
+  "operator": "Operador",
+  "opening_hours": "Horari",
+  "seasonal": "De temporada",
+  "natural": "Natural",
+  "wheelchair": "Accés amb cadira de rodes"
+ },
+ "reports": {
+  "ok": "💧 Raja",
+  "dry": "🚱 No raja",
+  "dirty": "🤢 Bruta"
+ },
+ "landing": {
+  "headline": "On puc beure aigua?",
+  "lead": "Punts d'aigua potable de Romania en un sol mapa, amb avisos de la gent: raja, seca, bruta.",
+  "cards": [
+   [
+    "💧",
+    "Raja o no",
+    "Mireu l'últim avís abans d'anar-hi a peu."
+   ],
+   [
+    "♿",
+    "Filtres útils",
+    "Punts oberts tot l'any i accessibles, si les dades ho diuen."
+   ]
+  ],
+  "faq": [
+   [
+    "L'aigua és segura?",
+    "L'aplicació no ho pot garantir. Mostra el que OpenStreetMap marca com a potable. Si té mal aspecte o olor, no en begueu i aviseu."
+   ]
+  ]
+ },
+ "filters": {
+  "perm": "Tot l'any",
+  "wc": "♿ Accessible"
+ }
+}
