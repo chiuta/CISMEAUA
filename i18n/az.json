@@ -1,0 +1,42 @@
+{
+ "tagline": "yaxınlığınızdakı içməli su",
+ "singular": "Su mənbəyi",
+ "fields": {
+  "operator": "Operator",
+  "opening_hours": "İş saatları",
+  "seasonal": "Mövsümi",
+  "natural": "Təbii",
+  "wheelchair": "Əlil arabası ilə giriş"
+ },
+ "reports": {
+  "ok": "💧 Su axır",
+  "dry": "🚱 Su yoxdur",
+  "dirty": "🤢 Çirklidir"
+ },
+ "landing": {
+  "headline": "Harada su içmək olar?",
+  "lead": "Rumıniyadakı içməli su nöqtələri bir xəritədə, insanların bildirdikləri ilə: axır, quruyub, çirklidir.",
+  "cards": [
+   [
+    "💧",
+    "Axır, ya yox",
+    "Ora piyada getməzdən əvvəl son bildirişi yoxlayın."
+   ],
+   [
+    "♿",
+    "Faydalı filtrlər",
+    "İl boyu işləyən və əlil arabası ilə əlçatan nöqtələr, məlumatda göstərildiyi yerlərdə."
+   ]
+  ],
+  "faq": [
+   [
+    "Su təhlükəsizdirmi?",
+    "Tətbiq buna zəmanət verə bilməz. O, OpenStreetMap-in içməli su kimi işarələdiklərini göstərir. Görünüşü və ya qoxusu şübhəlidirsə, içməyin və bildirin."
+   ]
+  ]
+ },
+ "filters": {
+  "perm": "Bütün il",
+  "wc": "♿ Əlçatan"
+ }
+}

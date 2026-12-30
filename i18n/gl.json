@@ -1,0 +1,42 @@
+{
+ "tagline": "auga potable preto de ti",
+ "singular": "Fonte de auga",
+ "fields": {
+  "operator": "Operador",
+  "opening_hours": "Horario",
+  "seasonal": "De tempada",
+  "natural": "Natural",
+  "wheelchair": "Acceso en cadeira de rodas"
+ },
+ "reports": {
+  "ok": "💧 Corre auga",
+  "dry": "🚱 Sen auga",
+  "dirty": "🤢 Sucia"
+ },
+ "landing": {
+  "headline": "Onde se pode beber auga?",
+  "lead": "Puntos de auga potable en Romanía nun só mapa, co que comunicou a xente: corre, seca, sucia.",
+  "cards": [
+   [
+    "💧",
+    "Corre ou non",
+    "Comproba o último aviso antes de camiñar ata alí."
+   ],
+   [
+    "♿",
+    "Filtros útiles",
+    "Puntos dispoñibles todo o ano e accesibles en cadeira de rodas, onde os datos o indican."
+   ]
+  ],
+  "faq": [
+   [
+    "É segura a auga?",
+    "A aplicación non o pode garantir. Amosa o que OpenStreetMap marca como auga potable. Se ten mal aspecto ou mal cheiro, non a bebas e comunícao."
+   ]
+  ]
+ },
+ "filters": {
+  "perm": "Todo o ano",
+  "wc": "♿ Accesible"
+ }
+}

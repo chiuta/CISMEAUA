@@ -1,0 +1,42 @@
+{
+ "tagline": "omi mímu nítòsí rẹ",
+ "singular": "Orísun omi",
+ "fields": {
+  "operator": "Olùṣàkóso",
+  "opening_hours": "Àwọn wákàtí",
+  "seasonal": "Ti àsìkò",
+  "natural": "Ti àdánidá",
+  "wheelchair": "Ìwọlé fún kẹ̀kẹ́ arọ"
+ },
+ "reports": {
+  "ok": "💧 Ó ń ṣàn",
+  "dry": "🚱 Kò sí omi",
+  "dirty": "🤢 Ó dọ̀tí"
+ },
+ "landing": {
+  "headline": "Níbo ni o ti lè mu omi?",
+  "lead": "Àwọn ojú-ibi omi mímu ní Romania lórí máàpù kan, pẹ̀lú ohun tí àwọn ènìyàn jábọ̀: ó ń ṣàn, ó gbẹ, ó dọ̀tí.",
+  "cards": [
+   [
+    "💧",
+    "Bóyá ó ń ṣàn tàbí bẹ́ẹ̀ kọ́",
+    "Ṣàyẹ̀wò ìjábọ̀ tuntun kí o tó rìn lọ síbẹ̀."
+   ],
+   [
+    "♿",
+    "Àwọn asẹ́ tó wúlò",
+    "Àwọn ojú-ibi tó ṣiṣẹ́ jálẹ̀ ọdún tí kẹ̀kẹ́ arọ sì lè dé, níbi tí dátà bá sọ bẹ́ẹ̀."
+   ]
+  ],
+  "faq": [
+   [
+    "Ṣé omi náà dára láti mu?",
+    "Áàpù náà kò lè fi dá ọ lójú. Ó ń fi ohun tí OpenStreetMap sàmì sí gẹ́gẹ́ bí omi mímu hàn. Tí ìrísí tàbí òórùn rẹ̀ bá ṣàjèjì, má ṣe mu ún, kí o sì jábọ̀ rẹ̀."
+   ]
+  ]
+ },
+ "filters": {
+  "perm": "Jálẹ̀ ọdún",
+  "wc": "♿ Ó ṣeé dé"
+ }
+}

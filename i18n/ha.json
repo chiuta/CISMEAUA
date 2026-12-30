@@ -1,0 +1,42 @@
+{
+ "tagline": "ruwan sha kusa da kai",
+ "singular": "Tushen ruwa",
+ "fields": {
+  "operator": "Mai gudanarwa",
+  "opening_hours": "Lokutan aiki",
+  "seasonal": "Na lokaci-lokaci",
+  "natural": "Na halitta",
+  "wheelchair": "Shigar keken guragu"
+ },
+ "reports": {
+  "ok": "💧 Yana gudana",
+  "dry": "🚱 Babu ruwa",
+  "dirty": "🤢 Mai datti"
+ },
+ "landing": {
+  "headline": "A ina za ka sha ruwa?",
+  "lead": "Wuraren ruwan sha a Romania a taswira ɗaya, tare da abin da mutane suka ruwaito: yana gudana, ya bushe, yana da datti.",
+  "cards": [
+   [
+    "💧",
+    "Yana gudana ko a'a",
+    "Duba rahoto na baya-bayan nan kafin ka tafi can."
+   ],
+   [
+    "♿",
+    "Matata masu amfani",
+    "Wuraren da ke aiki duk shekara kuma keken guragu zai iya kaiwa, inda bayanai suka nuna."
+   ]
+  ],
+  "faq": [
+   [
+    "Ruwan yana da aminci?",
+    "Manhajar ba za ta iya bada tabbaci ba. Tana nuna abin da OpenStreetMap ya yi wa alamar ruwan sha. Idan kamanninsa ko ƙamshinsa bai yi daidai ba, kada ka sha, kuma ka ba da rahoto."
+   ]
+  ]
+ },
+ "filters": {
+  "perm": "Duk shekara",
+  "wc": "♿ Ana iya shiga"
+ }
+}

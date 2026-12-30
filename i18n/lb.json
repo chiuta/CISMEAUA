@@ -1,0 +1,42 @@
+{
+ "tagline": "Drénkwaasser an Ärer Géigend",
+ "singular": "Waasserquell",
+ "fields": {
+  "operator": "Bedreiwer",
+  "opening_hours": "Ëffnungszäiten",
+  "seasonal": "Saisonal",
+  "natural": "Natierlech",
+  "wheelchair": "Zougang mam Rollstull"
+ },
+ "reports": {
+  "ok": "💧 Leeft",
+  "dry": "🚱 Kee Waasser",
+  "dirty": "🤢 Knaschteg"
+ },
+ "landing": {
+  "headline": "Wou kann ee Waasser drénken?",
+  "lead": "Drénkwaasserpunkten a Rumänien op enger Kaart, mat deem, wat d'Leit gemellt hunn: leeft, dréchen, knaschteg.",
+  "cards": [
+   [
+    "💧",
+    "Leeft et oder net",
+    "Kuckt déi lescht Meldung, ier Dir dohi gitt."
+   ],
+   [
+    "♿",
+    "Nëtzlech Filteren",
+    "Punkten, déi d'ganzt Joer op a mam Rollstull zougänglech sinn, wou d'Daten dat soen."
+   ]
+  ],
+  "faq": [
+   [
+    "Ass d'Waasser sécher?",
+    "D'App kann dat net garantéieren. Si weist, wat OpenStreetMap als Drénkwaasser markéiert. Wann et komesch ausgesäit oder richt, drénkt et net a mellt et."
+   ]
+  ]
+ },
+ "filters": {
+  "perm": "D'ganzt Joer",
+  "wc": "♿ Zougänglech"
+ }
+}

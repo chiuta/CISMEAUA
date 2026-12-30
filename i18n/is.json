@@ -1,0 +1,42 @@
+{
+ "tagline": "drykkjarvatn nálægt þér",
+ "singular": "Vatnsból",
+ "fields": {
+  "operator": "Rekstraraðili",
+  "opening_hours": "Opnunartími",
+  "seasonal": "Árstíðabundið",
+  "natural": "Náttúrulegt",
+  "wheelchair": "Hjólastólaaðgengi"
+ },
+ "reports": {
+  "ok": "💧 Rennandi",
+  "dry": "🚱 Ekkert vatn",
+  "dirty": "🤢 Óhreint"
+ },
+ "landing": {
+  "headline": "Hvar er hægt að fá drykkjarvatn?",
+  "lead": "Drykkjarvatnsstaðir í Rúmeníu á einu korti, með því sem fólk hefur tilkynnt: rennandi, þurrt, óhreint.",
+  "cards": [
+   [
+    "💧",
+    "Rennur eða ekki",
+    "Skoðaðu nýjustu tilkynninguna áður en þú gengur þangað."
+   ],
+   [
+    "♿",
+    "Gagnlegar síur",
+    "Staðir sem eru opnir allt árið og með hjólastólaaðgengi, þar sem gögnin segja það."
+   ]
+  ],
+  "faq": [
+   [
+    "Er vatnið öruggt?",
+    "Appið getur ekki ábyrgst það. Það sýnir það sem OpenStreetMap merkir sem drykkjarvatn. Ef vatnið lítur illa út eða lyktar undarlega, ekki drekka það og tilkynntu það."
+   ]
+  ]
+ },
+ "filters": {
+  "perm": "Allt árið",
+  "wc": "♿ Aðgengilegt"
+ }
+}

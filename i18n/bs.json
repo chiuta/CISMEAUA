@@ -1,0 +1,42 @@
+{
+ "tagline": "pitka voda u vašoj blizini",
+ "singular": "Izvor vode",
+ "fields": {
+  "operator": "Operator",
+  "opening_hours": "Radno vrijeme",
+  "seasonal": "Sezonski",
+  "natural": "Prirodni",
+  "wheelchair": "Pristup za invalidska kolica"
+ },
+ "reports": {
+  "ok": "💧 Teče",
+  "dry": "🚱 Nema vode",
+  "dirty": "🤢 Prljava"
+ },
+ "landing": {
+  "headline": "Gdje možete piti vodu?",
+  "lead": "Mjesta s pitkom vodom u Rumuniji na jednoj karti, uz ono što su građani prijavili: teče, presušilo, prljavo.",
+  "cards": [
+   [
+    "💧",
+    "Teče li ili ne",
+    "Provjerite posljednju prijavu prije nego što krenete tamo."
+   ],
+   [
+    "♿",
+    "Korisni filteri",
+    "Mjesta dostupna cijele godine i pristupačna invalidskim kolicima, gdje to podaci navode."
+   ]
+  ],
+  "faq": [
+   [
+    "Da li je voda sigurna?",
+    "Aplikacija to ne može garantovati. Prikazuje ono što je u OpenStreetMap označeno kao pitka voda. Ako izgleda ili miriše loše, nemojte je piti i prijavite to."
+   ]
+  ]
+ },
+ "filters": {
+  "perm": "Cijele godine",
+  "wc": "♿ Pristupačno"
+ }
+}

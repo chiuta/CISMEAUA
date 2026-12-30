@@ -1,0 +1,42 @@
+{
+ "tagline": "biyo la cabbo oo kuu dhow",
+ "singular": "Isha biyaha",
+ "fields": {
+  "operator": "Hawlwadeenka",
+  "opening_hours": "Saacadaha",
+  "seasonal": "Xilliyeed",
+  "natural": "Dabiici ah",
+  "wheelchair": "Gelitaanka kursiga curyaanka"
+ },
+ "reports": {
+  "ok": "💧 Wuu qulqulayaa",
+  "dry": "🚱 Biyo ma jiraan",
+  "dirty": "🤢 Wasakh"
+ },
+ "landing": {
+  "headline": "Xaggee biyo ka cabbi kartaa?",
+  "lead": "Goobaha biyaha la cabbo ee Romania oo hal khariidad ku yaal, iyo waxa dadku soo sheegeen: qulqulaya, qalalan, wasakh ah.",
+  "cards": [
+   [
+    "💧",
+    "Ma qulqulayaan mise maya",
+    "Hubi warbixintii ugu dambeysay intaadan halkaas u lugeyn."
+   ],
+   [
+    "♿",
+    "Shaandhooyin waxtar leh",
+    "Goobaha sanadka oo dhan shaqeeya ee kursiga curyaanku geli karo, meesha xogtu sheegto."
+   ]
+  ],
+  "faq": [
+   [
+    "Biyuhu ma ammaan baa?",
+    "App-ku ma dammaanad qaadi karo. Wuxuu muujiyaa waxa OpenStreetMap u calaamadiso biyo la cabbo. Haddii ay muuqaal ama ur khaldan yihiin, ha cabbin oo soo sheeg."
+   ]
+  ]
+ },
+ "filters": {
+  "perm": "Sanadka oo dhan",
+  "wc": "♿ Waa la geli karaa"
+ }
+}

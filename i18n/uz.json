@@ -1,0 +1,42 @@
+{
+ "tagline": "yaqiningizdagi ichimlik suvi",
+ "singular": "Suv manbai",
+ "fields": {
+  "operator": "Operator",
+  "opening_hours": "Ish vaqti",
+  "seasonal": "Mavsumiy",
+  "natural": "Tabiiy",
+  "wheelchair": "Nogironlar aravachasida kirish"
+ },
+ "reports": {
+  "ok": "💧 Oqyapti",
+  "dry": "🚱 Suv yoʻq",
+  "dirty": "🤢 Iflos"
+ },
+ "landing": {
+  "headline": "Qayerda suv ichsa boʻladi?",
+  "lead": "Ruminiyadagi ichimlik suvi nuqtalari bitta xaritada, odamlar xabarlari bilan: oqyapti, qurigan, iflos.",
+  "cards": [
+   [
+    "💧",
+    "Oqyaptimi yoki yoʻqmi",
+    "U yerga borishdan oldin soʻnggi xabarni tekshiring."
+   ],
+   [
+    "♿",
+    "Foydali filtrlar",
+    "Maʼlumotlarda koʻrsatilgan boʻlsa, yil boʻyi ishlaydigan va aravachada kirsa boʻladigan nuqtalar."
+   ]
+  ],
+  "faq": [
+   [
+    "Suv xavfsizmi?",
+    "Ilova bunga kafolat bera olmaydi. U OpenStreetMap ichimlik suvi deb belgilagan joylarni koʻrsatadi. Suv koʻrinishi yoki hidi shubhali boʻlsa, uni ichmang va xabar bering."
+   ]
+  ]
+ },
+ "filters": {
+  "perm": "Yil boʻyi",
+  "wc": "♿ Qulay kirish"
+ }
+}

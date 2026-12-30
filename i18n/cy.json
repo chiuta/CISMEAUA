@@ -1,0 +1,42 @@
+{
+ "tagline": "dŵr yfed yn eich ymyl",
+ "singular": "Ffynhonnell ddŵr",
+ "fields": {
+  "operator": "Gweithredwr",
+  "opening_hours": "Oriau",
+  "seasonal": "Tymhorol",
+  "natural": "Naturiol",
+  "wheelchair": "Mynediad i gadair olwyn"
+ },
+ "reports": {
+  "ok": "💧 Yn llifo",
+  "dry": "🚱 Dim dŵr",
+  "dirty": "🤢 Budr"
+ },
+ "landing": {
+  "headline": "Ble gallwch yfed dŵr?",
+  "lead": "Pwyntiau dŵr yfed yn Rwmania ar un map, gyda'r hyn a adroddodd pobl: yn llifo, yn sych, yn fudr.",
+  "cards": [
+   [
+    "💧",
+    "Yn llifo ai peidio",
+    "Gwiriwch yr adroddiad diweddaraf cyn cerdded yno."
+   ],
+   [
+    "♿",
+    "Hidlyddion defnyddiol",
+    "Pwyntiau ar gael drwy'r flwyddyn ac yn hygyrch i gadair olwyn, lle mae'r data'n dweud hynny."
+   ]
+  ],
+  "faq": [
+   [
+    "Ydy'r dŵr yn ddiogel?",
+    "Ni all yr ap warantu hynny. Mae'n dangos yr hyn mae OpenStreetMap yn ei nodi fel dŵr yfed. Os yw'n edrych neu'n arogli'n amheus, peidiwch â'i yfed a rhowch wybod amdano."
+   ]
+  ]
+ },
+ "filters": {
+  "perm": "Drwy'r flwyddyn",
+  "wc": "♿ Hygyrch"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "tagline": "ava vexwarinê ya nêzîkî te",
+ "singular": "Çavkaniya avê",
+ "fields": {
+  "operator": "Operator",
+  "opening_hours": "Demjimêr",
+  "seasonal": "Demsalî",
+  "natural": "Xwezayî",
+  "wheelchair": "Gihîştina bi kursiya bi teker"
+ },
+ "reports": {
+  "ok": "💧 Diherike",
+  "dry": "🚱 Av tune",
+  "dirty": "🤢 Qirêj"
+ },
+ "landing": {
+  "headline": "Tu li ku dikarî av vexwî?",
+  "lead": "Xalên ava vexwarinê yên Romanyayê li ser nexşeyekê, bi tiştên ku mirovan ragihandine: diherike, ziwa ye, qirêj e.",
+  "cards": [
+   [
+    "💧",
+    "Diherike an na",
+    "Berî ku tu peyatî herî wir, ragihandina dawî kontrol bike."
+   ],
+   [
+    "♿",
+    "Parzûnên bikêr",
+    "Xalên tevahiya salê û yên ji bo kursiya bi teker gihîştbar, li cihên ku dane vê dibêjin."
+   ]
+  ],
+  "faq": [
+   [
+    "Av ewle ye?",
+    "Sepan nikare vê garantî bike. Ew tiştê ku OpenStreetMap wek ava vexwarinê nîşan dide nîşan dide. Heke xuyanî an bêhna wê xerab be, venexwe û ragihîne."
+   ]
+  ]
+ },
+ "filters": {
+  "perm": "Tevahiya salê",
+  "wc": "♿ Gihîştbar"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "tagline": "edateko ura zure inguruan",
+ "singular": "Ur-iturria",
+ "fields": {
+  "operator": "Operadorea",
+  "opening_hours": "Ordutegia",
+  "seasonal": "Sasoikoa",
+  "natural": "Naturala",
+  "wheelchair": "Gurpil-aulkiarentzako sarbidea"
+ },
+ "reports": {
+  "ok": "💧 Ura dario",
+  "dry": "🚱 Urik ez",
+  "dirty": "🤢 Zikina"
+ },
+ "landing": {
+  "headline": "Non edan daiteke ura?",
+  "lead": "Errumaniako edateko ur-puntuak mapa bakarrean, jendeak jakinarazitakoarekin: ura dario, lehor, zikin.",
+  "cards": [
+   [
+    "💧",
+    "Ura dario ala ez",
+    "Begiratu azken jakinarazpena hara oinez joan aurretik."
+   ],
+   [
+    "♿",
+    "Iragazki erabilgarriak",
+    "Urte osoko eta gurpil-aulkiarentzat irisgarriak diren puntuak, datuek hala diotenean."
+   ]
+  ],
+  "faq": [
+   [
+    "Ura segurua da?",
+    "Aplikazioak ezin du bermatu. OpenStreetMap-ek edateko ur gisa markatutakoa erakusten du. Itxura edo usain txarra badu, ez edan eta jakinarazi."
+   ]
+  ]
+ },
+ "filters": {
+  "perm": "Urte osoan",
+  "wc": "♿ Irisgarria"
+ }
+}
