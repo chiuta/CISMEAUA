@@ -1,0 +1,42 @@
+{
+ "tagline": "air minum di dekat Anda",
+ "singular": "Sumber air",
+ "fields": {
+  "operator": "Operator",
+  "opening_hours": "Jam buka",
+  "seasonal": "Musiman",
+  "natural": "Alami",
+  "wheelchair": "Akses kursi roda"
+ },
+ "reports": {
+  "ok": "💧 Mengalir",
+  "dry": "🚱 Tidak ada air",
+  "dirty": "🤢 Kotor"
+ },
+ "landing": {
+  "headline": "Di mana bisa minum air?",
+  "lead": "Titik air minum di Rumania dalam satu peta, dengan laporan warga: mengalir, kering, kotor.",
+  "cards": [
+   [
+    "💧",
+    "Mengalir atau tidak",
+    "Periksa laporan terbaru sebelum berjalan ke sana."
+   ],
+   [
+    "♿",
+    "Filter berguna",
+    "Titik yang buka sepanjang tahun dan ramah kursi roda, bila datanya ada."
+   ]
+  ],
+  "faq": [
+   [
+    "Apakah airnya aman?",
+    "Aplikasi tidak bisa menjaminnya. Yang ditampilkan adalah yang ditandai OpenStreetMap sebagai air minum. Jika tampak atau berbau aneh, jangan diminum dan laporkan."
+   ]
+  ]
+ },
+ "filters": {
+  "perm": "Sepanjang tahun",
+  "wc": "♿ Dapat diakses"
+ }
+}
