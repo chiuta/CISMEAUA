@@ -1,0 +1,42 @@
+{
+ "tagline": "inuming tubig na malapit sa iyo",
+ "singular": "Pinagkukunan ng tubig",
+ "fields": {
+  "operator": "Operator",
+  "opening_hours": "Oras",
+  "seasonal": "Pana-panahon",
+  "natural": "Natural",
+  "wheelchair": "Access sa wheelchair"
+ },
+ "reports": {
+  "ok": "💧 Umaagos",
+  "dry": "🚱 Walang tubig",
+  "dirty": "🤢 Marumi"
+ },
+ "landing": {
+  "headline": "Saan ka makakainom ng tubig?",
+  "lead": "Mga puntong inuman ng tubig sa Romania sa iisang mapa, kasama ang iniulat ng mga tao: umaagos, tuyo, marumi.",
+  "cards": [
+   [
+    "💧",
+    "Umaagos o hindi",
+    "Tingnan ang pinakabagong ulat bago maglakad papunta roon."
+   ],
+   [
+    "♿",
+    "Mga kapaki-pakinabang na filter",
+    "Mga puntong bukas buong taon at accessible sa wheelchair, kung sinasabi ng datos."
+   ]
+  ],
+  "faq": [
+   [
+    "Ligtas ba ang tubig?",
+    "Hindi ito magagarantiya ng app. Ipinapakita nito ang minarkahan ng OpenStreetMap na inuming tubig. Kung mukhang hindi maayos o may kakaibang amoy, huwag inumin at iulat ito."
+   ]
+  ]
+ },
+ "filters": {
+  "perm": "Buong taon",
+  "wc": "♿ Accessible"
+ }
+}

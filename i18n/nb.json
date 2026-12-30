@@ -1,0 +1,42 @@
+{
+ "tagline": "drikkevann nær deg",
+ "singular": "Vannkilde",
+ "fields": {
+  "operator": "Operatør",
+  "opening_hours": "Åpningstider",
+  "seasonal": "Sesongbasert",
+  "natural": "Naturlig",
+  "wheelchair": "Rullestoltilgang"
+ },
+ "reports": {
+  "ok": "💧 Renner",
+  "dry": "🚱 Ikke vann",
+  "dirty": "🤢 Skittent"
+ },
+ "landing": {
+  "headline": "Hvor kan du drikke vann?",
+  "lead": "Drikkevannspunkter i Romania på ett kart, med det folk har rapportert: renner, tørt, skittent.",
+  "cards": [
+   [
+    "💧",
+    "Renner det eller ikke",
+    "Sjekk den siste rapporten før du går dit."
+   ],
+   [
+    "♿",
+    "Nyttige filtre",
+    "Helårs- og rullestoltilgjengelige punkter, der dataene sier det."
+   ]
+  ],
+  "faq": [
+   [
+    "Er vannet trygt?",
+    "Appen kan ikke garantere det. Den viser det OpenStreetMap merker som drikkevann. Hvis det ser rart ut eller lukter feil, ikke drikk det, og meld fra."
+   ]
+  ]
+ },
+ "filters": {
+  "perm": "Hele året",
+  "wc": "♿ Tilgjengelig"
+ }
+}
