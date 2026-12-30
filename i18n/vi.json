@@ -1,0 +1,42 @@
+{
+ "tagline": "nước uống gần bạn",
+ "singular": "Nguồn nước",
+ "fields": {
+  "operator": "Đơn vị vận hành",
+  "opening_hours": "Giờ mở cửa",
+  "seasonal": "Theo mùa",
+  "natural": "Tự nhiên",
+  "wheelchair": "Lối cho xe lăn"
+ },
+ "reports": {
+  "ok": "💧 Đang chảy",
+  "dry": "🚱 Không có nước",
+  "dirty": "🤢 Bẩn"
+ },
+ "landing": {
+  "headline": "Uống nước ở đâu?",
+  "lead": "Các điểm nước uống ở Romania trên một bản đồ, kèm điều người dân báo: đang chảy, cạn, bẩn.",
+  "cards": [
+   [
+    "💧",
+    "Có chảy hay không",
+    "Xem báo cáo mới nhất trước khi đi bộ đến đó."
+   ],
+   [
+    "♿",
+    "Bộ lọc hữu ích",
+    "Điểm dùng quanh năm và cho xe lăn, nếu dữ liệu có ghi."
+   ]
+  ],
+  "faq": [
+   [
+    "Nước có an toàn không?",
+    "Ứng dụng không thể bảo đảm. Nó hiện những gì OpenStreetMap đánh dấu là nước uống. Nếu trông hoặc ngửi lạ, đừng uống và hãy báo."
+   ]
+  ]
+ },
+ "filters": {
+  "perm": "Quanh năm",
+  "wc": "♿ Dễ tiếp cận"
+ }
+}
