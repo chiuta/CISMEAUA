@@ -1,0 +1,42 @@
+{
+ "tagline": "maji ya kunywa karibu nawe",
+ "singular": "Chanzo cha maji",
+ "fields": {
+  "operator": "Mwendeshaji",
+  "opening_hours": "Saa za kazi",
+  "seasonal": "Cha msimu",
+  "natural": "Asilia",
+  "wheelchair": "Ufikiaji wa kiti cha magurudumu"
+ },
+ "reports": {
+  "ok": "💧 Yanatiririka",
+  "dry": "🚱 Hakuna maji",
+  "dirty": "🤢 Machafu"
+ },
+ "landing": {
+  "headline": "Unaweza kunywa maji wapi?",
+  "lead": "Vituo vya maji ya kunywa nchini Romania kwenye ramani moja, na watu walivyoripoti: yanatiririka, pamekauka, ni machafu.",
+  "cards": [
+   [
+    "💧",
+    "Yanatoka au hayatoki",
+    "Angalia ripoti ya mwisho kabla ya kutembea huko."
+   ],
+   [
+    "♿",
+    "Vichujio muhimu",
+    "Vituo vya mwaka mzima na vinavyofikika kwa kiti cha magurudumu, pale data inaposema."
+   ]
+  ],
+  "faq": [
+   [
+    "Je, maji ni salama?",
+    "Programu haiwezi kuhakikisha. Inaonyesha kile OpenStreetMap inachokitaja kuwa maji ya kunywa. Yakionekana au kunuka vibaya, usinywe na uripoti."
+   ]
+  ]
+ },
+ "filters": {
+  "perm": "Mwaka mzima",
+  "wc": "♿ Inafikika"
+ }
+}
